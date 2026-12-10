@@ -43,6 +43,7 @@ Infrastructure that sits between MCP clients and servers to enforce policy, log 
 - [qm-labs/agent-mcp-gateway](https://github.com/qm-labs/agent-mcp-gateway) - Per-subagent MCP access controls. Loads only 3 tools instead of all definitions. Prevents context window bloat.
 - [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy) - Bridge between Streamable HTTP and stdio MCP transports.
 - [smart-mcp-proxy/mcpproxy-go](https://github.com/smart-mcp-proxy/mcpproxy-go) - Go-based MCP proxy with security features.
+- [usmamalik345/bleedstop](https://github.com/usmamalik345/bleedstop) - MCP security gateway (stdio and Streamable HTTP) that checks every tools/call: pinned tool-definition hash, tool-description poisoning scan, per-tenant Cedar policy, injection guard on arguments, then a budget decision. By Osama Malik.
 
 ## Firewalls and Guardrails
 
