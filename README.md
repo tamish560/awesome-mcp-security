@@ -52,6 +52,7 @@ Runtime enforcement tools that block malicious requests, detect threats, and app
 - [General-Analysis/mcp-guard](https://github.com/General-Analysis/mcp-guard) - Secures MCP clients from prompt injection attacks and other threats.
 - [GenTelLab/MCP-Guard](https://github.com/GenTelLab/MCP-Guard) - Multi-stage defense-in-depth framework for securing MCP in agentic AI. Research-backed.
 - [promptfoo](https://www.promptfoo.dev/docs/red-team/mcp-security-testing/) - Red-team testing framework with MCP proxy for enterprise security testing.
+- [devsoniclk/mcp-guard](https://github.com/devsoniclk/mcp-guard) - Policy firewall for MCP servers: tool allow and deny lists, argument rules, secret redaction, taint tracking after untrusted reads, and a JSONL audit log. Runs as a stdio proxy in front of any server, no code changes. By devsoniclk.
 
 ## Observability and Tracing
 
