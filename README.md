@@ -52,6 +52,8 @@ Runtime enforcement tools that block malicious requests, detect threats, and app
 - [General-Analysis/mcp-guard](https://github.com/General-Analysis/mcp-guard) - Secures MCP clients from prompt injection attacks and other threats.
 - [GenTelLab/MCP-Guard](https://github.com/GenTelLab/MCP-Guard) - Multi-stage defense-in-depth framework for securing MCP in agentic AI. Research-backed.
 - [promptfoo](https://www.promptfoo.dev/docs/red-team/mcp-security-testing/) - Red-team testing framework with MCP proxy for enterprise security testing.
+- [syates-sys/aegis-mcp](https://github.com/syates-sys/aegis-mcp) - Deterministic zero-trust runtime firewall and transparent MCP proxy for SQL, MongoDB, and Redis with a 312 KB native Rust policy kernel, PII redaction, human approval gates, and SHA-256 hash-chained audit logs.
+
 
 ## Observability and Tracing
 
