@@ -31,7 +31,8 @@ Tools that inspect MCP servers for vulnerabilities, misconfigurations, and malic
 - [ModelContextProtocol-Security/mcpserver-audit](https://github.com/ModelContextProtocol-Security/mcpserver-audit) - Audits MCP servers for security problems before use. Part of the Cloud Security Alliance MCP Security initiative.
 - [slowmist/MCP-Security-Checklist](https://github.com/slowmist/MCP-Security-Checklist) - Comprehensive security checklist for MCP-based AI tools. By SlowMist.
 - [MCPGuard](https://usemcpguard.io/) - Security scanner for MCP servers. Commercial with free tier.
-
+- [anarwade469-ship-it/mcp-audit](https://github.com/anarwade469-ship-it/mcp-audit) - Deterministic, zero-API-key security scanner for AI agents and MCP servers (CLI, web scorecard, 1-click GitHub URL scanning, and PDF reports). MIT licensed.
+- 
 ## Gateways and Proxies
 
 Infrastructure that sits between MCP clients and servers to enforce policy, log traffic, and control access.
@@ -43,7 +44,6 @@ Infrastructure that sits between MCP clients and servers to enforce policy, log 
 - [qm-labs/agent-mcp-gateway](https://github.com/qm-labs/agent-mcp-gateway) - Per-subagent MCP access controls. Loads only 3 tools instead of all definitions. Prevents context window bloat.
 - [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy) - Bridge between Streamable HTTP and stdio MCP transports.
 - [smart-mcp-proxy/mcpproxy-go](https://github.com/smart-mcp-proxy/mcpproxy-go) - Go-based MCP proxy with security features.
-
 ## Firewalls and Guardrails
 
 Runtime enforcement tools that block malicious requests, detect threats, and apply policies.
