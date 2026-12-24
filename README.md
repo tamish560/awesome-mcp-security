@@ -31,7 +31,7 @@ Tools that inspect MCP servers for vulnerabilities, misconfigurations, and malic
 - [ModelContextProtocol-Security/mcpserver-audit](https://github.com/ModelContextProtocol-Security/mcpserver-audit) - Audits MCP servers for security problems before use. Part of the Cloud Security Alliance MCP Security initiative.
 - [slowmist/MCP-Security-Checklist](https://github.com/slowmist/MCP-Security-Checklist) - Comprehensive security checklist for MCP-based AI tools. By SlowMist.
 - [MCPGuard](https://usemcpguard.io/) - Security scanner for MCP servers. Commercial with free tier.
-- [AlphaEnginev1/apqa-check](https://github.com/AlphaEnginev1/apqa-check) - Deterministic MCP and OAuth 2.1 conformance checker (RFC 9728, RFC 8414, PKCE S256, CORS, and session isolation) available as a zero-dependency CLI, GitHub Action, and free hosted MCP/web checker at [apqasecurity.com](https://apqasecurity.com/check).
+- [AlphaEnginev1/apqa-check](https://github.com/AlphaEnginev1/apqa-check) - Deterministic MCP and OAuth 2.1 conformance checker (RFC 9728, RFC 8414, RFC 9207, PKCE S256, and CORS) available as a zero-dependency CLI, GitHub Action, and free hosted MCP/web checker at [apqasecurity.com](https://apqasecurity.com/check).
 
 ## Gateways and Proxies
 
