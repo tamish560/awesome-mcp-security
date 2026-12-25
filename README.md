@@ -51,6 +51,7 @@ Runtime enforcement tools that block malicious requests, detect threats, and app
 - [ressl/mcp-firewall](https://github.com/ressl/mcp-firewall) - Open-source security gateway for AI agents. Policy enforcement, threat detection, compliance-ready audit logging.
 - [General-Analysis/mcp-guard](https://github.com/General-Analysis/mcp-guard) - Secures MCP clients from prompt injection attacks and other threats.
 - [GenTelLab/MCP-Guard](https://github.com/GenTelLab/MCP-Guard) - Multi-stage defense-in-depth framework for securing MCP in agentic AI. Research-backed.
+- [idioma/txguard](https://github.com/idioma/txguard) - Pre-sign firewall MCP server that simulates an AI agent wallet's unsigned EVM/Solana transaction or EIP-712 signature on live chain state and returns ALLOW / WARN / BLOCK before signing. By idioma.
 - [promptfoo](https://www.promptfoo.dev/docs/red-team/mcp-security-testing/) - Red-team testing framework with MCP proxy for enterprise security testing.
 
 ## Observability and Tracing
