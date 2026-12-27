@@ -89,6 +89,7 @@ Tools and libraries for authenticating MCP clients and servers.
 
 Tools for penetration testing MCP deployments and security research.
 
+- [ShulkwiSEC/bb-huge-pro](https://github.com/ShulkwiSEC/bb-huge-pro) - Self-hosted AI bug bounty workbench with 121 MCP tools, program policy gating, 24-stage deterministic recon, typed Knowledge Graph v9 chain inference, and FalkorDB GraphRAG (also includes lightweight edition [ShulkwiSEC/bb-huge](https://github.com/ShulkwiSEC/bb-huge)). By ShulkwiSEC.
 - [cyproxio/mcp-for-security](https://github.com/cyproxio/mcp-for-security) - MCP servers for security tools: SQLMap, FFUF, NMAP, Masscan. Integrate pentesting into AI workflows.
 - [FuzzingLabs/mcp-security-hub](https://github.com/FuzzingLabs/mcp-security-hub) - Offensive security MCP servers: Nmap, Ghidra, Nuclei, SQLMap, Hashcat.
 - [securityfortech/secops-mcp](https://github.com/securityfortech/secops-mcp) - All-in-one security testing toolbox through a single MCP interface. Pentesting, bug bounty, threat hunting.
