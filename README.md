@@ -31,6 +31,7 @@ Tools that inspect MCP servers for vulnerabilities, misconfigurations, and malic
 - [ModelContextProtocol-Security/mcpserver-audit](https://github.com/ModelContextProtocol-Security/mcpserver-audit) - Audits MCP servers for security problems before use. Part of the Cloud Security Alliance MCP Security initiative.
 - [slowmist/MCP-Security-Checklist](https://github.com/slowmist/MCP-Security-Checklist) - Comprehensive security checklist for MCP-based AI tools. By SlowMist.
 - [MCPGuard](https://usemcpguard.io/) - Security scanner for MCP servers. Commercial with free tier.
+- [luxiaolei/mcp-sandbox-promptfoo-ci-kit](https://github.com/luxiaolei/mcp-sandbox-promptfoo-ci-kit) - Checks local MCP server configs for wrapper and credential risks and estimates tool schema size. Includes 18 response checks and 7 JSON examples for Promptfoo. By IntelliFin.
 
 ## Gateways and Proxies
 
