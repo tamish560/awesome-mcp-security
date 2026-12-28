@@ -77,6 +77,7 @@ Tools for restricting which tools agents can call and managing permissions.
 - [Microsoft Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) - Specification for MCP security gateways and agent governance in enterprise environments.
 - [clerk/mcp-tools](https://github.com/clerk/mcp-tools) - Tools for building secure MCP integrations across client and server side. By Clerk.
 - [Sandbox0 MCP Access Control](https://sandbox0.ai/blog/2026-05/mcp-tool-access-control-protocol-controls) - Restrict which tools AI agents can call through protocol-level controls.
+- [Kylrix/kylrix](https://github.com/Kylrix/kylrix) - Local-first workspace with an encrypted vault, scoped agent access keys and persistent memory over MCP, CLI and REST API. By Kylrix.
 
 ## Authentication
 
