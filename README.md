@@ -48,6 +48,7 @@ Infrastructure that sits between MCP clients and servers to enforce policy, log 
 
 Runtime enforcement tools that block malicious requests, detect threats, and apply policies.
 
+- [cantainer/cantainer](https://github.com/cantainer/cantainer) - Experimental rootless sandbox for stdio MCP servers that enforces declared filesystem and network permissions with Linux Landlock and seccomp; supports signed OCI packages. By Cantainer.
 - [ressl/mcp-firewall](https://github.com/ressl/mcp-firewall) - Open-source security gateway for AI agents. Policy enforcement, threat detection, compliance-ready audit logging.
 - [General-Analysis/mcp-guard](https://github.com/General-Analysis/mcp-guard) - Secures MCP clients from prompt injection attacks and other threats.
 - [GenTelLab/MCP-Guard](https://github.com/GenTelLab/MCP-Guard) - Multi-stage defense-in-depth framework for securing MCP in agentic AI. Research-backed.
