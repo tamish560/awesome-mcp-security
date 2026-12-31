@@ -48,6 +48,7 @@ Infrastructure that sits between MCP clients and servers to enforce policy, log 
 
 Runtime enforcement tools that block malicious requests, detect threats, and apply policies.
 
+- [sushant-me/auditmcp](https://github.com/sushant-me/auditmcp) - Deterministic pre-deployment auditor and signed, taint-aware call guard for MCP tools. Ed25519 capabilities, fail-closed proxy, signed audit chain, and real OpenCode/Codex/Harness integrations. By Sushant Poudel.
 - [ressl/mcp-firewall](https://github.com/ressl/mcp-firewall) - Open-source security gateway for AI agents. Policy enforcement, threat detection, compliance-ready audit logging.
 - [General-Analysis/mcp-guard](https://github.com/General-Analysis/mcp-guard) - Secures MCP clients from prompt injection attacks and other threats.
 - [GenTelLab/MCP-Guard](https://github.com/GenTelLab/MCP-Guard) - Multi-stage defense-in-depth framework for securing MCP in agentic AI. Research-backed.
