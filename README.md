@@ -48,6 +48,7 @@ Infrastructure that sits between MCP clients and servers to enforce policy, log 
 
 Runtime enforcement tools that block malicious requests, detect threats, and apply policies.
 
+- [framerslab/guards.md](https://github.com/framerslab/guards.md) - The mcp-guards proxy checks local MCP tool calls for protected paths and redacts secrets from replies. By Framers Lab.
 - [ressl/mcp-firewall](https://github.com/ressl/mcp-firewall) - Open-source security gateway for AI agents. Policy enforcement, threat detection, compliance-ready audit logging.
 - [General-Analysis/mcp-guard](https://github.com/General-Analysis/mcp-guard) - Secures MCP clients from prompt injection attacks and other threats.
 - [GenTelLab/MCP-Guard](https://github.com/GenTelLab/MCP-Guard) - Multi-stage defense-in-depth framework for securing MCP in agentic AI. Research-backed.
